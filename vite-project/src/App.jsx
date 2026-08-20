@@ -1,10 +1,14 @@
+
 import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import { Post } from './components/Post'
 
+// src/App.jsx
 
+// Um componente React é essencialmente uma função que retorna JSX
 function App(){
 
   const username = "flipee";
@@ -18,14 +22,25 @@ function App(){
         <h1>VibeCheck ✨</h1>
       </header>
           <p>BEm vindo a rede social onde a sua vibe importa</p>
-      <article className="post-card">
-        <h3>@{username}</h3>
-        <p>Vibe do momento: <strong>{currentVibe}</strong></p>
-        <time>Postado às: {postTime}</time>
-      </article>
+      
+      <Post
+      author = "pedrin"
+      vibe = "vendo o bk"
+      content = "acabei de comer um hamburger"
+      />
+      <Post
+      author = "joaozin"
+      vibe = "vendo o mec"
+      content = "acabei de comer um xtudo"
+      />
+      <Post
+      author = "Gusta"
+      vibe = "S"
+      content = "Astd"
+      />
+
     </main>
   );
 }
 
 export default App;
-import './App.css'
